@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://douglas1804nunes-netizen.github.io/BiancaNunesTeixeira/sitemap.xml
