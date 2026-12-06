@@ -3,7 +3,7 @@
 // ============================================================
 const CONFIG = {
   // Número do WhatsApp com DDI + DDD, só dígitos. Ex.: '5511999999999'
-  whatsapp: '',
+  whatsapp: '5567992270957',
   instagram: '', // Ex.: 'https://instagram.com/usuario'
   facebook: '',  // Ex.: 'https://facebook.com/pagina'
 };
